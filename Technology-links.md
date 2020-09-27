@@ -1,7 +1,10 @@
-- Docker [documentation link](https://docs.docker.com/reference/)
-- MySQL [site link](https://www.mysql.com/)
-- SQLAlchemy [site link](https://www.sqlalchemy.org/)
-- Falcon framework
-- Falcon crud [project link](https://pypi.org/project/falcon-autocrud/)
-- PyMySQL [project link](https://pypi.org/project/PyMySQL)
-- WSGI ref [documentation link]()
+- Docker [documentation link](https://docs.docker.com/reference/) That's what this project is all about
+- MySQL [site link](https://www.mysql.com/) I don't consider this truly open source, may want to switch to MariaDB
+- SQLAlchemy [site link](https://www.sqlalchemy.org/) Because working with an Object Relational Mapper (ORM) saves a ton of work
+- Falcon framework [site link](https://falconframework.org/) The REST api will be served by this
+- Falcon crud [project link](https://pypi.org/project/falcon-autocrud/) Makes it real easy to add REST CRUD to the ORM
+- PyMySQL [project link](https://pypi.org/project/PyMySQL) Needed to access MySQL (or MariaDB)
+- WSGI ref [documentation link](https://docs.python.org/3.8/library/wsgiref.html) Could swap this for gunicorn
+- Prometheus [site link](https://prometheus.io/) metrics collector
+- falcon-prometheus [project link](https://gitlab.com/shdh/falcon-prometheus/-/tree/master) add metrics collection to falcon
+- prometheus-client [project link](https://github.com/prometheus/client_python) add metrics collection to any python app
