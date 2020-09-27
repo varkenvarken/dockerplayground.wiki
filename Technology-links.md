@@ -1,0 +1,7 @@
+- Docker [documentation link](https://docs.docker.com/reference/)
+- MySQL [site link](https://www.mysql.com/)
+- SQLAlchemy [site link](https://www.sqlalchemy.org/)
+- Falcon framework
+- Falcon crud [project link](https://pypi.org/project/falcon-autocrud/)
+- PyMySQL [project link](https://pypi.org/project/PyMySQL)
+- WSGI ref [documentation link]()
